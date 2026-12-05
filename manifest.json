@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "latestProfileVersion": "EU-2026.09.18.4",
+  "latestProfileVersion": "EU-2026.11.26.1",
   "profileUrl": "https://raw.githubusercontent.com/Bosiaangel/bdo-loot-studio-parser/main/eu-current.json",
-  "profileSha256": "7a2c382389ba4d2b6c286b99e9ddbf6a38ca1aea9fc43fe3ed938ca8325e3f47",
+  "profileSha256": "c2b0bd61e3cbb765ceb1a54598b740969d168272f781a9b90ff7ef88388b58e1",
   "sampleVersion": "",
   "sampleUrl": "",
   "sampleSha256": "",
-  "notes": "Wireshark-verified EU ground-loot profile after the 2026-09-17/18 patch: CF 18 01, item +33, quantity +37, shifted ground-loot checks +54/+137."
+  "notes": "EU ground-loot profile published 2026-11-26 from a 3/3 local calibration: signature 12 18 00, item +27, quantity +31, ground-loot checks +48/+131."
 }
