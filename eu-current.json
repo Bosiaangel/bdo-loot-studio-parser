@@ -1,32 +1,33 @@
 {
   "schemaVersion": 1,
-  "profileVersion": "EU-2026.11.26.1",
+  "profileVersion": "EU-2026.12.05.1",
   "region": "EU",
   "serverPort": 8889,
-  "signature": "12 18 00",
+  "signature": "43 1A 07",
   "signatureOffset": 3,
   "packetLengthOffset": 0,
   "packetLengthBytes": 3,
   "maximumPacketLength": 2000000,
-  "itemIdOffset": 27,
-  "quantityOffset": 31,
-  "minimumLength": 147,
+  "itemIdOffset": 33,
+  "quantityOffset": 37,
+  "minimumLength": 153,
   "maxReasonableItemId": 10000000,
   "maxReasonableQuantity": 10000000000,
   "groundLootOnly": true,
   "groundLootChecks": [
     {
-      "offset": 48,
+      "offset": 54,
       "bytes": "00 00 00"
     },
     {
-      "offset": 131,
+      "offset": 137,
       "bytes": "00"
     }
   ],
   "suppressLookbackBytes": 96,
   "suppressStateTimeoutMilliseconds": 2000,
   "suppressIfPrecededBy": [
-    "08 00 00 AE 17"
+    "0D 00 00 B3 16",
+    "13 00 00 EB 0D"
   ]
 }
