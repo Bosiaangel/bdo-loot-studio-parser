@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "latestProfileVersion": "EU-2026.12.05.1",
+  "latestProfileVersion": "EU-2026.12.07.2",
   "profileUrl": "https://raw.githubusercontent.com/Bosiaangel/bdo-loot-studio-parser/main/eu-current.json",
-  "profileSha256": "af6dd37305bcf23204b7396878fb070201fd4cbeb55a7b2b5b766211947f4bc8",
+  "profileSha256": "de83071004f119e264ac4adff98bfeb3ac388facacd702ca9c4231ecb3135623",
   "sampleVersion": "",
   "sampleUrl": "",
   "sampleSha256": "",
-  "notes": "EU ground-loot profile published 2026-12-05 from a 3/3 local calibration: signature 43 1A 07, item +33, quantity +37, minimum length 153, ground-loot checks +54/+137."
+  "notes": "EU ground-loot profile published 2026-12-07 from a 3/3 local calibration: signature 43 1A, item +33, quantity +37, minimum length 153, ground-loot checks +54/+137."
 }

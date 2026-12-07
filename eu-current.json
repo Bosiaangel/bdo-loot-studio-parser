@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "profileVersion": "EU-2026.12.05.1",
+  "profileVersion": "EU-2026.12.07.2",
   "region": "EU",
   "serverPort": 8889,
-  "signature": "43 1A 07",
+  "signature": "43 1A",
   "signatureOffset": 3,
   "packetLengthOffset": 0,
   "packetLengthBytes": 3,
@@ -24,10 +24,7 @@
       "bytes": "00"
     }
   ],
-  "suppressLookbackBytes": 96,
-  "suppressStateTimeoutMilliseconds": 2000,
-  "suppressIfPrecededBy": [
-    "0D 00 00 B3 16",
-    "13 00 00 EB 0D"
-  ]
+  "suppressLookbackBytes": 0,
+  "suppressStateTimeoutMilliseconds": 0,
+  "suppressIfPrecededBy": []
 }
